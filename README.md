@@ -5,7 +5,7 @@ Aplicación web "Hola Mundo" en Node.js (Express) con un pipeline de CI/CD en Gi
 **Autor:** Robert Plaza Brito (2024-2174) · ITLA
 
 - Repositorio: https://github.com/RobertJPB/hola-mundo-devops
-- Aplicación en producción: _(pegar aquí la URL de Render)_
+- Aplicación en producción: https://hola-mundo-devops-6238.onrender.com
 
 ## Estructura
 
